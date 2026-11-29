@@ -1,0 +1,1 @@
+systemctl --user stop steam-rpc.service

@@ -1,0 +1,8 @@
+{
+    "steam_summaries_url": "https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v2/",
+    "pipe_prefix": "discord-ipc-",
+    "player_get_api_param": "gameextrainfo",
+    "discord_rpc_state": "via Steam",
+    "discord_rpc_game_pref": "Now Playing: ",
+    "discord_rpc_l_image": "steam"
+}
